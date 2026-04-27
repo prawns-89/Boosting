@@ -1,0 +1,26 @@
+# Data directories (ignore large raw datasets)
+data/raw/
+data/raw1/
+data/*.csv
+
+# Trained models (can be large)
+models/*.json
+models/*.joblib
+models/*.pkl
+
+# Python specifics
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+.env
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# IDEs
+.vscode/
+.idea/

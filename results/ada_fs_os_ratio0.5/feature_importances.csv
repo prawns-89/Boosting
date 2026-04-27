@@ -1,0 +1,15 @@
+feature,importance
+followers_count,0.24435938686648304
+bio_length,0.17760556399233304
+statuses_count,0.09899627660676222
+max_like_count,0.09264891282000119
+friends_per_day_lifetime,0.06346723405362777
+followers_per_day_lifetime,0.05561703458110798
+avg_retweet_count,0.048197745026218736
+account_age_days,0.04543358081497041
+frac_has_hashtags,0.04032521669513003
+listed_to_followers_ratio,0.033199054490993446
+statuses_per_day_lifetime,0.030099688805084707
+following_to_follower_ratio,0.027448321655175686
+name_length,0.022610900268835072
+friends_count,0.019991083323276565
