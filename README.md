@@ -1,4 +1,4 @@
-# Social Media Bot Detection 🤖
+# Social Media Bot Detection 
 
 A Machine Learning project focused on detecting bot accounts on social media platforms by comparing different ensemble methods, handling severe class imbalance, and tuning decision thresholds.
 
@@ -11,7 +11,7 @@ Key challenges addressed in this project:
 - **Extreme Class Imbalance**: Bots represent a tiny fraction (~8%) of the total dataset.
 - **Recall vs. Precision Trade-offs**: Tuning models to actively catch bots without falsely flagging normal users.
 
-## 🚀 Experiments & Methodology
+##  Experiments & Methodology
 
 We conducted several experiments to find the optimal configuration for bot detection:
 
@@ -25,7 +25,7 @@ We conducted several experiments to find the optimal configuration for bot detec
 * **Bot Precision**: 41%
 * **F1-Score**: 0.44
 
-## 📁 Project Structure
+##  Project Structure
 
 ```text
 ├── data/                  # Dataset directory (ignored in git to save space)
@@ -42,7 +42,7 @@ We conducted several experiments to find the optimal configuration for bot detec
 └── README.md
 ```
 
-## 🛠️ How to Run
+##  How to Run
 
 1. **Install Dependencies**
    ```bash
@@ -60,7 +60,7 @@ We conducted several experiments to find the optimal configuration for bot detec
    python src/models/xgb_model_raw.py
    ```
 
-## 📊 Key Findings (Feature Importance)
+##  Key Findings (Feature Importance)
 Across all models, the most predictive features for identifying bots consistently involved:
 1. `is_verified`: Verified accounts are almost never bots.
 2. `followers_count`: Bots tend to have artificially low or highly specific follower counts.
